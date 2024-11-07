@@ -4,5 +4,5 @@ Welcome to the ditap-curriculum-update wiki!
 * [Disability:IN - Procure Access](https://disabilityin.org/what-we-do/procure-access/)
 * [Mission-led procurement and market-shaping: Lessons from Camden Council](https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/jul/mission-led-procurement-and-market-shaping-lessons-camden-council)
 * [Innovative Procurement Empowerment Centre - Resources Guidance](https://www.ipec.org.uk/resources-guidance/)
-
-
+  * Small and Medium Enterprise Tender Support Guide
+  * Public Innovation Procurement Resource Kit
