@@ -12,6 +12,8 @@ Welcome to the ditap-curriculum-update wiki!
   * [Unit 7 - Working in the open](https://lunar-eclipse-a5a.notion.site/Unit-7-Working-in-the-open-f6157a34cc494e90a7fede0e931b7640)
   * [Unit 8 - Overcoming Legal, Financial & Organisational Barriers](https://lunar-eclipse-a5a.notion.site/Unit-8-Overcoming-Legal-Financial-Organisational-Barriers-6952065523a845b5b05c7059322ca93d)
 * [Open Contracting Partnership](https://www.open-contracting.org/)
+* [PEATWorks: Buy IT](https://www.peatworks.org/digital-accessibility-toolkits/buy-it/)
+* [DisabilityIn: Procure Access](https://disabilityin.org/what-we-do/procure-access/)
 * [Foundation for Public Code - Process code for software procurement](https://processcode.publiccode.net/1a-getting-oriented.html)
   1. Orientation
 
