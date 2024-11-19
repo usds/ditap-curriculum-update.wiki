@@ -12,3 +12,24 @@ Welcome to the ditap-curriculum-update wiki!
   * [Unit 7 - Working in the open](https://lunar-eclipse-a5a.notion.site/Unit-7-Working-in-the-open-f6157a34cc494e90a7fede0e931b7640)
   * [Unit 8 - Overcoming Legal, Financial & Organisational Barriers](https://lunar-eclipse-a5a.notion.site/Unit-8-Overcoming-Legal-Financial-Organisational-Barriers-6952065523a845b5b05c7059322ca93d)
 * [Open Contracting Partnership](https://www.open-contracting.org/)
+* [Foundation for Public Code - Process code for software procurement](https://processcode.publiccode.net/1a-getting-oriented.html)
+  1. Orientation
+  [a. Welcome!](https://processcode.publiccode.net/1a-getting-oriented.html)
+  [b. Capacity-building](https://processcode.publiccode.net/1b-capacity-building.html)
+  [c. Discovery research](https://processcode.publiccode.net/1c-discovery-research-and-problem-statement.html)
+  [d. Market research](https://processcode.publiccode.net/1d-market-research.html)
+  [e. Strategic analysis](https://processcode.publiccode.net/1e-strategic-analysis.html)
+  2. Planning
+  [a. Planning phase](https://processcode.publiccode.net/2a-planning-phase-introduction.html)
+  [b. Modularization](https://processcode.publiccode.net/2b-modularization.html)
+  [c. RFP writing](https://processcode.publiccode.net/2c-rfp-writing.html)
+  3. Assessment
+  [a. Assessment phase](https://processcode.publiccode.net/3a-assessment-phase.html)
+  [b. Vendor interactions](https://processcode.publiccode.net/3b-vendor-interactions.html)
+  [c. Bid evaluation](https://processcode.publiccode.net/3c-bid-evaluation.html)
+  [d. Contracting](https://processcode.publiccode.net/3d-contracting.html)
+  4. Implementation
+  [a. Implementation phase](https://processcode.publiccode.net/4a-implementation-phase.html)
+  [b. Agile development](https://processcode.publiccode.net/4b-agile-development.html)
+  [c. Integration](https://processcode.publiccode.net/4c-integration.html)
+
