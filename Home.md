@@ -16,24 +16,38 @@ Welcome to the ditap-curriculum-update wiki!
   1. Orientation
 
     a. [Welcome!](https://processcode.publiccode.net/1a-getting-oriented.html)
+
     b. [Capacity-building](https://processcode.publiccode.net/1b-capacity-building.html)
+
     c. [Discovery research](https://processcode.publiccode.net/1c-discovery-research-and-problem-statement.html)
+
     d. [Market research](https://processcode.publiccode.net/1d-market-research.html)
+
     e. [Strategic analysis](https://processcode.publiccode.net/1e-strategic-analysis.html)
 
   2. Planning
+
     a. [Planning phase](https://processcode.publiccode.net/2a-planning-phase-introduction.html)
+
     b. [Modularization](https://processcode.publiccode.net/2b-modularization.html)
+
     c. [RFP writing](https://processcode.publiccode.net/2c-rfp-writing.html)
 
   3. Assessment
+
     a. [Assessment phase](https://processcode.publiccode.net/3a-assessment-phase.html)
+
     b. [Vendor interactions](https://processcode.publiccode.net/3b-vendor-interactions.html)
+
     c. [Bid evaluation](https://processcode.publiccode.net/3c-bid-evaluation.html)
+
     d. [Contracting](https://processcode.publiccode.net/3d-contracting.html)
 
   4. Implementation
+
     a. [Implementation phase](https://processcode.publiccode.net/4a-implementation-phase.html)
+
     b. [Agile development](https://processcode.publiccode.net/4b-agile-development.html)
+
     c. [Integration](https://processcode.publiccode.net/4c-integration.html)
 
