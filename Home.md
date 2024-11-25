@@ -1,19 +1,28 @@
-Welcome to the ditap-curriculum-update wiki!
+# Welcome to the DITAP Curriculum Update wiki!
 
+#Purpose
 * [Public Sector Procurement Innovation: Resource Library](https://docs.google.com/document/d/1CzbKmnpkShlJu-M1ShcbMYU7wZimOO09theyPh3FkdA/edit?tab=t.0#heading=h.9jqjxsp0fzbv) - Google Docs
-* [Disability:IN - Procure Access](https://disabilityin.org/what-we-do/procure-access/)
+* [UCL Institute for Innovation and Public Purpose](https://www.ucl.ac.uk/bartlett/public-purpose/)
 * [Mission-led procurement and market-shaping: Lessons from Camden Council](https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/jul/mission-led-procurement-and-market-shaping-lessons-camden-council)
 * [Innovative Procurement Empowerment Centre - Resources Guidance](https://www.ipec.org.uk/resources-guidance/)
   * Small and Medium Enterprise Tender Support Guide
   * Public Innovation Procurement Resource Kit
-* [UCL Institute for Innovation and Public Purpose](https://www.ucl.ac.uk/bartlett/public-purpose/)
+
+## Accessibility
+* [Disability:IN - Procure Access](https://disabilityin.org/what-we-do/procure-access/)
+* [PEATWorks: Buy IT](https://www.peatworks.org/digital-accessibility-toolkits/buy-it/)
+
+Education
 * [Teaching Public Service Digital](https://www.teachingpublicservice.digital/)
   * [Syllabus Index](https://www.teachingpublicservice.digital/en/syllabus-index)
   * [Unit 7 - Working in the open](https://lunar-eclipse-a5a.notion.site/Unit-7-Working-in-the-open-f6157a34cc494e90a7fede0e931b7640)
   * [Unit 8 - Overcoming Legal, Financial & Organisational Barriers](https://lunar-eclipse-a5a.notion.site/Unit-8-Overcoming-Legal-Financial-Organisational-Barriers-6952065523a845b5b05c7059322ca93d)
+
+## Fairness
 * [Open Contracting Partnership](https://www.open-contracting.org/)
-* [PEATWorks: Buy IT](https://www.peatworks.org/digital-accessibility-toolkits/buy-it/)
-* [DisabilityIn: Procure Access](https://disabilityin.org/what-we-do/procure-access/)
+
+## Digital Public Goods / Open Source / Open Data
+* [Public Digital - Open Source in government: creating the conditions for success](https://assets.public.digital/Open_Source_Report.pdf) [PDF]
 * [Foundation for Public Code - Process code for software procurement](https://processcode.publiccode.net/1a-getting-oriented.html)
   1. Orientation
 
