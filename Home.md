@@ -1,6 +1,8 @@
 # Welcome to the DITAP Curriculum Update wiki!
 
-#Purpose
+Note that this is a work in progress and should be seen as an informal resource. 
+
+## Purpose
 * [Public Sector Procurement Innovation: Resource Library](https://docs.google.com/document/d/1CzbKmnpkShlJu-M1ShcbMYU7wZimOO09theyPh3FkdA/edit?tab=t.0#heading=h.9jqjxsp0fzbv) - Google Docs
 * [UCL Institute for Innovation and Public Purpose](https://www.ucl.ac.uk/bartlett/public-purpose/)
 * [Mission-led procurement and market-shaping: Lessons from Camden Council](https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/jul/mission-led-procurement-and-market-shaping-lessons-camden-council)
