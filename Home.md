@@ -64,3 +64,6 @@ Education
 
       c. [Integration](https://processcode.publiccode.net/4c-integration.html)
 
+## Procurement Resources
+* [Is GSA Taking Advantage of Industry with their Machine Learning & Artificial Intelligence RFI?](https://www.publicspendforum.net/blogs/frank-mcnally/2021/02/03/is-gsa-taking-advantage-of-industry-with-their-machine-learning-artificial-intelligence-rfi/)
+
