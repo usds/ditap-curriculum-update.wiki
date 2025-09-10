@@ -1,6 +1,6 @@
 # Welcome to the DITAP Curriculum Update wiki!
 
-This wiki page is for federal government procurement professionals who are participating in or who have already taken the DITAP course, and DITAP course vendors. Please use this page as a resource for information related to the 2025 DITAP curriculum update. 
+This wiki page is for federal government procurement professionals who are participating in or who have already taken the DITAP course, as well as DITAP course vendors. Please use this page as a resource for information related to the 2025 DITAP curriculum update. 
 
 _Note that this is a work in progress and should be seen as an informal resource._
 
