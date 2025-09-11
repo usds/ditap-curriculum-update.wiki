@@ -86,7 +86,7 @@ _Note that this is a work in progress and should be seen as an informal resource
 
 <br>
 
-## Procurement Case Studies
+## Innovative Procurement Case Studies
 * [U.S. Tax Court: Case Management RFQ](https://github.com/ustaxcourt/case-management-rfq)
 * [State of Alaska RFP: Eligibility Information System - Enhanced Search Tool](https://github.com/akhealth/RFP-Search-Unification/blob/master/1-Request-for-Proposals.md)
   * [State of Alaska RFP: Eligibility Modernization Milestone 2](https://github.com/akhealth/RFP-IES-Milestone2/blob/main/00_IES_MILESTONE2_RFP.md)
