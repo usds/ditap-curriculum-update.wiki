@@ -4,13 +4,6 @@ This wiki page is for federal government procurement professionals who are parti
 
 _Note that this is a work in progress and should be seen as an informal resource._
 
-[Purpose](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#purpose) <br>
-[Accessibility](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#accessibility) <br>
-[Education](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#education) <br>
-[Fairness](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#fairness) <br>
-[Digital Public Goods / Open Source / Open Data](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#digital-public-goods--open-source--open-data) <br>
-[Procurement Resources](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#procurement-resources)
-
 ***
 
 
