@@ -3,6 +3,7 @@
 This wiki page is for federal government procurement professionals who are participating in or who have already taken the DITAP course, as well as DITAP course vendors. Please use this page as a resource for information related to the 2025 DITAP curriculum update. 
 
 _Note that this is a work in progress and should be seen as an informal resource._
+<br>
 
 ***
 
@@ -82,4 +83,12 @@ _Note that this is a work in progress and should be seen as an informal resource
 ## Procurement Resources
 * [Is GSA Taking Advantage of Industry with their Machine Learning & Artificial Intelligence RFI?](https://www.publicspendforum.net/blogs/frank-mcnally/2021/02/03/is-gsa-taking-advantage-of-industry-with-their-machine-learning-artificial-intelligence-rfi/)
 * [The Institutional Architecture Lab (TIAL) White paper: A Well-Architected Framework for public procurement](https://tial.org/publications/a-well-architected-framework-for-public-procurement/)
+
+<br>
+
+## Procurement Case Studies
+* U.S. Tax Court: [Case Management RFQ](https://github.com/ustaxcourt/case-management-rfq)
+* [State of Alaska RFP: Eligibility Information System - Enhanced Search Tool](https://github.com/akhealth/RFP-Search-Unification/blob/master/1-Request-for-Proposals.md)
+  * [State of Alaska RFP: Eligibility Modernization Milestone 2](https://github.com/akhealth/RFP-IES-Milestone2/blob/main/00_IES_MILESTONE2_RFP.md)
+* [TSA's Instructions for Task Order Proposal Submission for Information Technology Managed Services Task Order Competition (with SOO)](https://acquisitiongateway.gov/documents/resources/11408?_a%5Eg_nid=11408)
 
