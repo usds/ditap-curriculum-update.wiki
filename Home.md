@@ -4,6 +4,16 @@ This wiki page is for federal government procurement professionals who are parti
 
 _Note that this is a work in progress and should be seen as an informal resource._
 
+[Purpose](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#purpose) <br>
+[Accessibility](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#accessibility) <br>
+[Education](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#education) <br>
+[Fairness](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#fairness) <br>
+[Digital Public Goods / Open Source / Open Data](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#digital-public-goods--open-source--open-data) <br>
+[Procurement Resources](https://github.com/usds/ditap-curriculum-update/wiki/Home/_edit#procurement-resources)
+
+***
+
+
 ## Purpose
 * [Public Sector Procurement Innovation: Resource Library](https://docs.google.com/document/d/1CzbKmnpkShlJu-M1ShcbMYU7wZimOO09theyPh3FkdA/edit?tab=t.0#heading=h.9jqjxsp0fzbv) - Google Docs
 * [UCL Institute for Innovation and Public Purpose](https://www.ucl.ac.uk/bartlett/public-purpose/)
@@ -12,18 +22,26 @@ _Note that this is a work in progress and should be seen as an informal resource
   * Small and Medium Enterprise Tender Support Guide
   * Public Innovation Procurement Resource Kit
 
+<br>
+
 ## Accessibility
 * [Disability:IN - Procure Access](https://disabilityin.org/what-we-do/procure-access/)
 * [PEATWorks: Buy IT](https://www.peatworks.org/digital-accessibility-toolkits/buy-it/)
 
-Education
+<br>
+
+## Education 
 * [Teaching Public Service Digital](https://www.teachingpublicservice.digital/)
   * [Syllabus Index](https://www.teachingpublicservice.digital/en/syllabus-index)
   * [Unit 7 - Working in the open](https://lunar-eclipse-a5a.notion.site/Unit-7-Working-in-the-open-f6157a34cc494e90a7fede0e931b7640)
   * [Unit 8 - Overcoming Legal, Financial & Organisational Barriers](https://lunar-eclipse-a5a.notion.site/Unit-8-Overcoming-Legal-Financial-Organisational-Barriers-6952065523a845b5b05c7059322ca93d)
 
+<br>
+
 ## Fairness
 * [Open Contracting Partnership](https://www.open-contracting.org/)
+
+<br>
 
 ## Digital Public Goods / Open Source / Open Data
 * [Public Digital - Open Source in government: creating the conditions for success](https://assets.public.digital/Open_Source_Report.pdf) [PDF]
@@ -65,6 +83,8 @@ Education
       b. [Agile development](https://processcode.publiccode.net/4b-agile-development.html)
 
       c. [Integration](https://processcode.publiccode.net/4c-integration.html)
+
+<br>
 
 ## Procurement Resources
 * [Is GSA Taking Advantage of Industry with their Machine Learning & Artificial Intelligence RFI?](https://www.publicspendforum.net/blogs/frank-mcnally/2021/02/03/is-gsa-taking-advantage-of-industry-with-their-machine-learning-artificial-intelligence-rfi/)
