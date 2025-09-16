@@ -25,7 +25,7 @@ _Note that this is a work in progress and should be seen as an informal resource
 <br>
 
 ## Education 
-* [Teaching Public Service Digital](https://www.teachingpublicservice.digital/)
+* [Teaching Public Service in the Digital Age](https://www.teachingpublicservice.digital/)
   * [Syllabus Index](https://www.teachingpublicservice.digital/en/syllabus-index)
   * [Unit 7 - Working in the open](https://lunar-eclipse-a5a.notion.site/Unit-7-Working-in-the-open-f6157a34cc494e90a7fede0e931b7640)
   * [Unit 8 - Overcoming Legal, Financial & Organisational Barriers](https://lunar-eclipse-a5a.notion.site/Unit-8-Overcoming-Legal-Financial-Organisational-Barriers-6952065523a845b5b05c7059322ca93d)
