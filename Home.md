@@ -13,8 +13,8 @@ _Note that this is a work in progress and should be seen as an informal resource
 * [UCL Institute for Innovation and Public Purpose](https://www.ucl.ac.uk/bartlett/public-purpose/)
 * [Mission-led procurement and market-shaping: Lessons from Camden Council](https://www.ucl.ac.uk/bartlett/public-purpose/publications/2024/jul/mission-led-procurement-and-market-shaping-lessons-camden-council)
 * [Innovative Procurement Empowerment Centre - Resources Guidance](https://www.ipec.org.uk/resources-guidance/)
-  * Small and Medium Enterprise Tender Support Guide
-  * Public Innovation Procurement Resource Kit
+  * [Small and Medium Enterprise Tender Support Guide](https://cp.catapult.org.uk/news/sme-tender-support-guide/)
+  * [Public Innovation Procurement Resource Kit](https://cp.catapult.org.uk/project/innovation-procurement-empowerment-centre/)
 
 <br>
 
@@ -82,7 +82,7 @@ _Note that this is a work in progress and should be seen as an informal resource
 
 ## Procurement Resources
 * [Is GSA Taking Advantage of Industry with their Machine Learning & Artificial Intelligence RFI?](https://www.publicspendforum.net/blogs/frank-mcnally/2021/02/03/is-gsa-taking-advantage-of-industry-with-their-machine-learning-artificial-intelligence-rfi/)
-* [The Institutional Architecture Lab (TIAL) White paper: A Well-Architected Framework for public procurement](https://tial.org/publications/a-well-architected-framework-for-public-procurement/)
+* [The Institutional Architecture Lab (TIAL) White Paper: A Well-Architected Framework for Public Procurement](https://tial.org/publications/a-well-architected-framework-for-public-procurement/)
 
 <br>
 
