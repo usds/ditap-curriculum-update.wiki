@@ -95,4 +95,4 @@ _Note that this is a work in progress and should be seen as an informal resource
 * [Periodic Table of Acquisition Innovations (PTAI)](https://acquisitiongateway.gov/periodic-table)
 * [White Paper: A new perspective on Innovation Procurement](https://digitalwellarena.se/wp-content/uploads/2025/02/white-paper-a-new-perspective-on-innovation-procurement.pdf)
 * [U.S. Government's Acquisition Gateway](https://acquisitiongateway.gov/) and [Document Library](https://acquisitiongateway.gov/documents)
-* [DAWSON Case Management System from the U.S. Tax Court](https://github.com/ustaxcourt/ef-cms/blob/staging/docs/what-is-dawson.md)
+* [DAWSON Case Management System from the U.S. Tax Court](https://github.com/ustaxcourt/ef-cms/blob/staging/docs/what-is-dawson.md) 
