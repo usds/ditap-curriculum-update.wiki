@@ -20,7 +20,7 @@ _Note that this is a work in progress and should be seen as an informal resource
 
 ## Accessibility
 * [Disability:IN - Procure Access](https://disabilityin.org/what-we-do/procure-access/)
-* [PEATWorks: Buy IT](https://www.peatworks.org/digital-accessibility-toolkits/buy-it/)
+* [Accessibility Requirements Tool (ART)](https://www.section508.gov/art/#/)
 
 <br>
 
