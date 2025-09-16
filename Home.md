@@ -86,7 +86,7 @@ _Note that this is a work in progress and should be seen as an informal resource
 
 <br>
 
-## Innovative Procurement Case Studies
+## Innovative Procurement Case Studies and Examples
 * [Case Study: Smithsonian National Museum of African American History and Culture](https://www.usgbc.org/sites/default/files/NMAAHC%20Case%20Study_November%202018_0.pdf)
 * [U.S. Tax Court: Case Management RFQ](https://github.com/ustaxcourt/case-management-rfq)
 * [State of Alaska RFP: Eligibility Information System - Enhanced Search Tool](https://github.com/akhealth/RFP-Search-Unification/blob/master/1-Request-for-Proposals.md)
@@ -95,3 +95,4 @@ _Note that this is a work in progress and should be seen as an informal resource
 * [Periodic Table of Acquisition Innovations (PTAI)](https://acquisitiongateway.gov/periodic-table)
 * [White Paper: A new perspective on Innovation Procurement](https://digitalwellarena.se/wp-content/uploads/2025/02/white-paper-a-new-perspective-on-innovation-procurement.pdf)
 * [U.S. Government's Acquisition Gateway](https://acquisitiongateway.gov/) and [Document Library](https://acquisitiongateway.gov/documents)
+* [DAWSON Case Management System from the U.S. Tax Court](https://github.com/ustaxcourt/ef-cms/blob/staging/docs/what-is-dawson.md)
